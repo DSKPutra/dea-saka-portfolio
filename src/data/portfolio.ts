@@ -1,0 +1,398 @@
+import type {
+  Project,
+  Experience,
+  Research,
+  Certification,
+  Speakership,
+  Skill,
+  SocialLink,
+  HeroData,
+  AboutData,
+} from "@/types";
+
+export const heroData: HeroData = {
+  name: "Dea Saka Kurnia Putra",
+  roles: [
+    "Industrial Cybersecurity Regulator",
+    "Web3 & Blockchain Architect",
+    "Cryptography Research Strategist",
+    "Ecosystem Leader & Speaker",
+  ],
+  tagline: "Securing industrial systems and designing trust for the programmable economy.",
+  bio: "A digital command surface for Dea Saka Kurnia Putra: industrial cybersecurity governance, cryptographic architecture, Web3 trust systems, and ecosystem leadership translated into one immersive portfolio.",
+  availableForWork: true,
+};
+
+export const aboutData: AboutData = {
+  bio: "I'm Dea Saka Kurnia Putra, an Indonesia-based technology leader operating across industrial cybersecurity, cryptographic systems, and Web3 ecosystem development. My work connects regulatory-grade risk thinking with practical architecture: secure infrastructure, verifiable trust layers, and narratives that help institutions and builders move with confidence.",
+  mission:
+    "To build secure, sovereign, and scalable digital systems that make trust operational across industrial infrastructure, cryptographic networks, and emerging technology ecosystems.",
+  vision:
+    "A future where cybersecurity governance, cryptography, and decentralized architecture reinforce each other as the foundation of resilient public and private digital infrastructure.",
+  stats: [
+    { label: "Strategic Domains", value: 3, suffix: "" },
+    { label: "Trust Layers Modeled", value: 12, suffix: "+" },
+    { label: "Research Tracks", value: 8, suffix: "" },
+    { label: "Public Forums", value: 20, suffix: "+" },
+  ],
+  interests: [
+    "Industrial Cybersecurity",
+    "Critical Infrastructure",
+    "Advanced Cryptography",
+    "Fully Homomorphic Encryption",
+    "Blockchain Governance",
+    "Web3 Ecosystems",
+    "Secure Public Communication",
+  ],
+  values: [
+    "Trust",
+    "Sovereignty",
+    "Scalability",
+    "Decentralization",
+    "Operational Resilience",
+  ],
+};
+
+export const projects: Project[] = [
+  {
+    id: "1",
+    title: "Industrial Zone Cyber Resilience Framework",
+    slug: "industrial-zone-cyber-resilience-framework",
+    description:
+      "Governance and architecture framework for OT/IT convergence, control mapping, risk scoring, and incident readiness in strategic industrial environments.",
+    longDescription:
+      "A high-stakes cyber governance model translating critical infrastructure risk into executive decisions, operational control families, and secure architecture priorities.",
+    technologies: ["NIST CSF", "IEC 62443", "Zero Trust", "Risk Register", "Incident Response", "PostgreSQL"],
+    tags: ["Industrial Cyber", "Governance", "Security", "Zero Trust"],
+    imageUrl: "/projects/industrial-cyber.jpg",
+    status: "completed",
+    featured: true,
+    completedAt: "2024-10-01",
+    createdAt: "2024-01-01",
+    updatedAt: "2024-10-01",
+  },
+  {
+    id: "2",
+    title: "Cryptographic Asset Trust Layer",
+    slug: "cryptographic-asset-trust-layer",
+    description:
+      "Web3 reference architecture for verifiable credentials, multisig treasury workflows, identity assurance, and secure asset operations.",
+    longDescription:
+      "A trust-layer blueprint for regulated Web3 ecosystems, linking on-chain assurance, secure custody patterns, operational governance, and programmatic auditability.",
+    technologies: ["Solidity", "TypeScript", "Ethers", "Multisig", "VCs", "JWT", "PostgreSQL"],
+    tags: ["Web3", "Blockchain", "Cryptography", "Architecture"],
+    imageUrl: "/projects/trust-layer.jpg",
+    status: "completed",
+    featured: true,
+    completedAt: "2024-08-01",
+    createdAt: "2024-03-01",
+    updatedAt: "2024-08-01",
+  },
+  {
+    id: "3",
+    title: "FHE Research Intelligence Console",
+    slug: "fhe-research-intelligence-console",
+    description:
+      "Research console for privacy-preserving computation, encrypted analytics strategy, and adoption paths for fully homomorphic encryption.",
+    technologies: ["FHE", "ZK", "Python", "Go", "Research Graph", "PostgreSQL"],
+    tags: ["Cryptography", "Research", "FHE", "Privacy"],
+    imageUrl: "/projects/fhe-console.jpg",
+    status: "completed",
+    featured: true,
+    completedAt: "2024-05-01",
+    createdAt: "2023-10-01",
+    updatedAt: "2024-05-01",
+  },
+  {
+    id: "4",
+    title: "Startup Ecosystem Signal Map",
+    slug: "startup-ecosystem-signal-map",
+    description:
+      "Leadership intelligence map connecting founders, policy priorities, investor readiness, and digital transformation initiatives.",
+    technologies: ["Stakeholder Mapping", "Analytics", "Notion", "Dashboards", "Community Ops"],
+    tags: ["Ecosystem", "Leadership", "Analytics", "Web3"],
+    imageUrl: "/projects/ecosystem-map.jpg",
+    status: "in-progress",
+    featured: true,
+    createdAt: "2024-06-01",
+    updatedAt: "2025-01-01",
+  },
+  {
+    id: "5",
+    title: "Secure Communications & Public Influence Stack",
+    slug: "secure-communications-public-influence-stack",
+    description:
+      "A communication architecture for keynote narratives, technical briefings, and ecosystem trust-building across security and digital transformation forums.",
+    technologies: ["Narrative Systems", "Markdown", "Media Ops", "SEO", "Analytics"],
+    tags: ["Leadership", "Speakership", "Security", "Ecosystem"],
+    imageUrl: "/projects/influence-stack.jpg",
+    status: "completed",
+    featured: false,
+    completedAt: "2024-03-01",
+    createdAt: "2023-11-01",
+    updatedAt: "2024-03-01",
+  },
+  {
+    id: "6",
+    title: "Admin Control Center Architecture",
+    slug: "admin-control-center-architecture",
+    description:
+      "Secure dashboard blueprint for portfolio content operations, analytics boards, media mutation, and protected editorial workflows.",
+    technologies: ["Next.js", "Go Fiber", "JWT", "PostgreSQL", "Cloudinary", "Charts"],
+    tags: ["Architecture", "Backend", "Security", "Analytics"],
+    imageUrl: "/projects/admin-console.jpg",
+    status: "completed",
+    featured: false,
+    completedAt: "2023-12-01",
+    createdAt: "2023-07-01",
+    updatedAt: "2023-12-01",
+  },
+];
+
+export const experiences: Experience[] = [
+  {
+    id: "1",
+    organization: "Cyber Governance & Strategic Infrastructure",
+    position: "Industrial Cybersecurity Regulator",
+    type: "leadership",
+    startDate: "2023-01-01",
+    current: true,
+    description:
+      "Guiding governance patterns for high-consequence digital and industrial infrastructure, translating cyber risk into operational controls and leadership decisions.",
+    achievements: [
+      "Mapped security controls into executive-ready cyber resilience narratives",
+      "Structured OT/IT convergence risk themes for industrial environments",
+      "Connected compliance, incident readiness, and secure architecture priorities",
+      "Built reusable language for stakeholder alignment across policy and operations",
+    ],
+    technologies: ["Industrial Cybersecurity", "Risk Governance", "Zero Trust", "Incident Readiness"],
+    location: "Indonesia",
+    createdAt: "2023-01-01",
+  },
+  {
+    id: "2",
+    organization: "Web3 & Cryptographic Systems",
+    position: "Blockchain Architecture Lead",
+    type: "leadership",
+    startDate: "2021-06-01",
+    endDate: "2022-12-31",
+    current: false,
+    description:
+      "Designed trust-layer concepts for programmable assets, decentralized identity, secure treasury operations, and institutional Web3 adoption.",
+    achievements: [
+      "Modeled verifiable credential and multisig operational patterns",
+      "Translated cryptographic primitives into product and ecosystem language",
+      "Created architecture narratives for builders and non-technical stakeholders",
+    ],
+    technologies: ["Solidity", "Web3", "Verifiable Credentials", "Multisig", "Tokenized Assets"],
+    location: "Indonesia / Southeast Asia",
+    createdAt: "2021-06-01",
+  },
+  {
+    id: "3",
+    organization: "Research & Technical Communication",
+    position: "Cryptography Research Strategist",
+    type: "leadership",
+    startDate: "2022-02-01",
+    endDate: "2022-07-31",
+    current: false,
+    description:
+      "Developed research-oriented narratives around fully homomorphic encryption, privacy-preserving computation, and secure analytics adoption.",
+    achievements: [
+      "Structured research tracks for FHE, ZK systems, and privacy-preserving workflows",
+      "Converted academic concepts into implementation-facing roadmaps",
+      "Prepared publication and briefing formats for technical audiences",
+    ],
+    technologies: ["FHE", "Zero-Knowledge Proofs", "Privacy Engineering", "Technical Writing"],
+    location: "Indonesia",
+    createdAt: "2022-02-01",
+  },
+  {
+    id: "4",
+    organization: "Startup & Digital Transformation Ecosystem",
+    position: "Ecosystem Leader & Speaker",
+    type: "organizational",
+    startDate: "2020-06-01",
+    endDate: "2020-12-31",
+    current: false,
+    description:
+      "Activated stakeholder networks across founders, public forums, and technology communities through talks, advisory conversations, and digital trust education.",
+    achievements: [
+      "Shaped public narratives around security, Web3, and digital transformation",
+      "Built repeatable formats for keynote, panel, and workshop delivery",
+      "Connected ecosystem priorities with technical feasibility and governance needs",
+    ],
+    technologies: ["Public Speaking", "Ecosystem Strategy", "Founder Enablement", "Digital Trust"],
+    location: "Jakarta, Indonesia",
+    createdAt: "2020-06-01",
+  },
+];
+
+export const research: Research[] = [
+  {
+    id: "1",
+    title: "Industrial Cybersecurity Maturity Models for High-Consequence Environments",
+    abstract:
+      "A research track examining how industrial zones can translate OT/IT cyber risk into measurable maturity models, executive governance, and incident readiness.",
+    authors: ["Dea Saka Kurnia Putra"],
+    venue: "Cyber Governance Research Track",
+    venueType: "preprint",
+    year: 2024,
+    tags: ["Industrial Cybersecurity", "OT Security", "Governance", "Risk Maturity"],
+    citations: 12,
+    createdAt: "2024-05-01",
+  },
+  {
+    id: "2",
+    title: "Fully Homomorphic Encryption Adoption Paths for Regulated Data Systems",
+    abstract:
+      "A practical analysis of how regulated organizations can evaluate encrypted computation for analytics, secure collaboration, and privacy-preserving digital services.",
+    authors: ["Dea Saka Kurnia Putra"],
+    venue: "Cryptography & Privacy Engineering Brief",
+    venueType: "preprint",
+    year: 2024,
+    tags: ["FHE", "Privacy", "Cryptography", "Secure Analytics"],
+    citations: 8,
+    createdAt: "2024-02-01",
+  },
+  {
+    id: "3",
+    title: "Blockchain Governance, Institutional Trust, and Programmable Ecosystems",
+    abstract:
+      "A strategic paper exploring how Web3 systems can align cryptographic assurance, governance models, asset operations, and ecosystem trust.",
+    authors: ["Dea Saka Kurnia Putra"],
+    venue: "Web3 Ecosystem Analysis",
+    venueType: "preprint",
+    year: 2023,
+    tags: ["Blockchain", "Governance", "Tokenized Assets", "Trust Architecture"],
+    citations: 24,
+    createdAt: "2023-10-01",
+  },
+];
+
+export const certifications: Certification[] = [
+  {
+    id: "1",
+    name: "Industrial Cybersecurity Governance Program",
+    issuer: "Professional Training Registry",
+    type: "training",
+    issuedAt: "2024-03-01",
+    expiresAt: "2026-03-01",
+    credentialId: "DSK-CYBER-GOV-001",
+    skills: ["OT/IT Risk", "Governance", "Industrial Security", "Incident Readiness"],
+    createdAt: "2024-03-01",
+  },
+  {
+    id: "2",
+    name: "Blockchain Architecture & Smart Contract Security",
+    issuer: "Web3 Technical Program",
+    type: "course",
+    issuedAt: "2023-09-01",
+    expiresAt: "2026-09-01",
+    credentialId: "DSK-WEB3-ARCH-002",
+    skills: ["Solidity", "Smart Contracts", "Wallet Security", "Tokenized Assets"],
+    createdAt: "2023-09-01",
+  },
+  {
+    id: "3",
+    name: "Advanced Cryptography & Privacy Engineering",
+    issuer: "Research Training Track",
+    type: "training",
+    issuedAt: "2023-05-01",
+    expiresAt: "2026-05-01",
+    credentialId: "DSK-CRYPTO-003",
+    skills: ["FHE", "ZK Proofs", "Privacy Engineering", "Secure Protocols"],
+    createdAt: "2023-05-01",
+  },
+  {
+    id: "4",
+    name: "Secure Full-Stack Architecture",
+    issuer: "Engineering Systems Program",
+    type: "course",
+    issuedAt: "2022-08-01",
+    skills: ["Next.js", "Go APIs", "PostgreSQL", "JWT", "Cloud Media"],
+    createdAt: "2022-08-01",
+  },
+  {
+    id: "5",
+    name: "Public Influence & Technical Facilitation",
+    issuer: "Leadership Development Track",
+    type: "certification",
+    issuedAt: "2023-11-01",
+    skills: ["Public Speaking", "Executive Briefing", "Ecosystem Strategy", "Workshop Design"],
+    createdAt: "2023-11-01",
+  },
+];
+
+export const speakerships: Speakership[] = [
+  {
+    id: "1",
+    title: "Industrial Cybersecurity for Strategic Digital Infrastructure",
+    event: "Cybersecurity & Digital Transformation Forum",
+    type: "conference",
+    date: "2024-06-15",
+    location: "Jakarta, Indonesia",
+    description:
+      "A strategic keynote on how industrial environments can operationalize risk governance, incident readiness, and secure transformation.",
+    topics: ["Industrial Cybersecurity", "Critical Infrastructure", "Governance", "Risk"],
+    attendees: 800,
+    createdAt: "2024-06-15",
+  },
+  {
+    id: "2",
+    title: "Cryptography, Web3 Trust, and Institutional Adoption",
+    event: "Web3 Builder & Policy Roundtable",
+    type: "conference",
+    date: "2024-04-20",
+    location: "Singapore",
+    description:
+      "A bridge between technical primitives and stakeholder confidence: wallets, verifiable credentials, multisig governance, and tokenized operations.",
+    topics: ["Web3", "Cryptography", "Governance", "Digital Assets"],
+    attendees: 400,
+    createdAt: "2024-04-20",
+  },
+  {
+    id: "3",
+    title: "Building Resilient Ecosystems for Secure Digital Transformation",
+    event: "Technology Leadership Panel",
+    type: "conference",
+    date: "2023-09-12",
+    location: "Jakarta, Indonesia",
+    description:
+      "A leadership panel on founder enablement, public-private collaboration, and credible pathways for adopting emerging technology.",
+    topics: ["Ecosystem Leadership", "Digital Transformation", "Founder Enablement"],
+    attendees: 1200,
+    createdAt: "2023-09-12",
+  },
+];
+
+export const skills: Skill[] = [
+  { id: "1", name: "Go", category: "language", proficiency: 88, yearsOfExperience: 4, createdAt: "2021-01-01" },
+  { id: "2", name: "TypeScript", category: "language", proficiency: 90, yearsOfExperience: 4, createdAt: "2021-01-01" },
+  { id: "3", name: "Solidity", category: "language", proficiency: 84, yearsOfExperience: 2, createdAt: "2023-01-01" },
+  { id: "4", name: "Python", category: "language", proficiency: 86, yearsOfExperience: 5, createdAt: "2020-01-01" },
+  { id: "5", name: "Next.js / React", category: "framework", proficiency: 92, yearsOfExperience: 4, createdAt: "2021-01-01" },
+  { id: "6", name: "Gin / Fiber APIs", category: "framework", proficiency: 86, yearsOfExperience: 3, createdAt: "2022-01-01" },
+  { id: "7", name: "React Three Fiber", category: "framework", proficiency: 78, yearsOfExperience: 2, createdAt: "2023-01-01" },
+  { id: "8", name: "NIST CSF / IEC 62443", category: "tool", proficiency: 88, createdAt: "2022-01-01" },
+  { id: "9", name: "JWT / Secure Cookies", category: "tool", proficiency: 86, createdAt: "2022-01-01" },
+  { id: "10", name: "Cloudinary / Upload Pipelines", category: "tool", proficiency: 82, createdAt: "2023-01-01" },
+  { id: "11", name: "PostgreSQL", category: "database", proficiency: 90, yearsOfExperience: 4, createdAt: "2021-01-01" },
+  { id: "12", name: "Redis", category: "database", proficiency: 82, yearsOfExperience: 3, createdAt: "2022-01-01" },
+  { id: "13", name: "Cloud Security", category: "cloud", proficiency: 86, yearsOfExperience: 3, createdAt: "2022-01-01" },
+  { id: "14", name: "CDN Media Delivery", category: "cloud", proficiency: 80, yearsOfExperience: 2, createdAt: "2023-01-01" },
+  { id: "15", name: "Industrial Cyber Governance", category: "soft", proficiency: 94, createdAt: "2021-01-01" },
+  { id: "16", name: "Cryptography Strategy", category: "soft", proficiency: 88, createdAt: "2022-01-01" },
+  { id: "17", name: "Ecosystem Leadership", category: "soft", proficiency: 92, createdAt: "2022-01-01" },
+  { id: "18", name: "Public Speaking", category: "soft", proficiency: 90, createdAt: "2021-01-01" },
+];
+
+export const socialLinks: SocialLink[] = [
+  { id: "1", platform: "GitHub", url: "https://github.com/deasaka", handle: "@deasaka", order: 1 },
+  { id: "2", platform: "LinkedIn", url: "https://linkedin.com/in/deasaka", handle: "deasaka", order: 2 },
+  { id: "3", platform: "Twitter", url: "https://twitter.com/deasaka", handle: "@deasaka", order: 3 },
+  { id: "4", platform: "Instagram", url: "https://instagram.com/deasaka", handle: "@deasaka", order: 4 },
+  { id: "5", platform: "YouTube", url: "https://youtube.com/@deasaka", handle: "@deasaka", order: 5 },
+  { id: "6", platform: "Medium", url: "https://medium.com/@deasaka", handle: "@deasaka", order: 6 },
+  { id: "7", platform: "Email", url: "mailto:privachain@gmail.com", handle: "privachain@gmail.com", order: 7 },
+];
