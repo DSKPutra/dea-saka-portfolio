@@ -31,7 +31,7 @@ export function ContactSection() {
   const [loading, setLoading] = useState(false);
   const [copied, setCopied] = useState(false);
 
-  const email = "privachain@gmail.com";
+  const email = "deasakakurniaputra.management@gmail.com";
 
   async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();

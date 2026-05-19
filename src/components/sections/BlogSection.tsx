@@ -9,38 +9,38 @@ import { formatDate } from "@/lib/utils";
 const samplePosts = [
   {
     id: "1",
-    title: "Designing Cyber Governance for Industrial Zones",
-    slug: "designing-cyber-governance-industrial-zones",
+    title: "Securing Indonesia's Critical Infrastructure: The ICS/OT Cybersecurity Imperative",
+    slug: "securing-indonesia-critical-infrastructure-ics-ot",
     excerpt:
-      "A practical view of how industrial environments can translate cyber risk into controls, executive decisions, and incident-ready operating models.",
-    tags: ["Industrial Cyber", "Governance", "OT"],
+      "Industrial Control Systems power everything from power grids to water treatment — yet most remain dangerously unprotected. Here's how Indonesia can build a resilient ICS/OT security posture before the next major breach.",
+    tags: ["ICS/OT", "Critical Infrastructure", "BSSN"],
     category: "Leadership",
-    readingTime: 12,
-    publishedAt: "2025-04-10",
+    readingTime: 14,
+    publishedAt: "2025-05-01",
     featured: true,
   },
   {
     id: "2",
-    title: "FHE, ZK, and the Future of Regulated Data Collaboration",
-    slug: "fhe-zk-regulated-data-collaboration",
+    title: "Sharia Crypto Assets: Building an Ethical Digital Economy for Muslims",
+    slug: "sharia-crypto-assets-ethical-digital-economy",
     excerpt:
-      "How privacy-preserving cryptography can unlock analytics and collaboration without forcing institutions to surrender sensitive data.",
-    tags: ["FHE", "ZK", "Privacy"],
-    category: "Research",
-    readingTime: 18,
-    publishedAt: "2025-03-22",
+      "As Indonesia's FSA moves to regulate digital assets, there's a unique opportunity to build a Sharia-compliant crypto ecosystem — one grounded in maqasid syariah, transparent governance, and genuine financial inclusion for Muslim investors.",
+    tags: ["Sharia Crypto", "Islamic Finance", "OJK"],
+    category: "Finance",
+    readingTime: 16,
+    publishedAt: "2025-04-12",
     featured: true,
   },
   {
     id: "3",
-    title: "What Web3 Needs from Institutional Trust",
-    slug: "web3-institutional-trust",
+    title: "IDNat-Blockchain: Why Indonesia Needs a Sovereign National Blockchain",
+    slug: "idnat-blockchain-indonesia-national-blockchain",
     excerpt:
-      "A builder-facing note on verifiable credentials, multisig governance, secure communication, and asset operations that institutions can understand.",
-    tags: ["Web3", "Trust", "Architecture"],
-    category: "Architecture",
-    readingTime: 10,
-    publishedAt: "2025-02-15",
+      "From identity verification to public procurement and land registries, a sovereign national blockchain could transform Indonesian public services. My IEEE research outlines the architecture, governance, and interoperability model to make it real.",
+    tags: ["Blockchain", "National Infrastructure", "IEEE"],
+    category: "Research",
+    readingTime: 11,
+    publishedAt: "2025-03-05",
     featured: false,
   },
 ];
@@ -50,6 +50,7 @@ const catColors: Record<string, string> = {
   Research: "#10b981",
   Architecture: "#7c3aed",
   Leadership: "#f59e0b",
+  Finance: "#0ea5e9",
 };
 
 export function BlogSection() {
