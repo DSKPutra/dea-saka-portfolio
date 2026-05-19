@@ -36,7 +36,7 @@ export function SpeakershipSection() {
             On Stage
           </h2>
           <p className="text-[#64748b] max-w-md mx-auto">
-            Sharing knowledge and insights at conferences, seminars, and community events
+            100+ national and international events on cybersecurity, blockchain, Islamic finance, and Web3. Curated selection below.
           </p>
         </motion.div>
 

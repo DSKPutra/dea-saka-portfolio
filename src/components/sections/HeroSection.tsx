@@ -145,10 +145,10 @@ export function HeroSection() {
           className="flex flex-wrap items-center justify-center gap-x-10 gap-y-4 mb-20"
         >
           {[
-            { label: "Cyber Domains", value: "3" },
-            { label: "Trust Layers", value: "12+" },
-            { label: "Research Tracks", value: "8" },
-            { label: "Public Forums", value: "20+" },
+            { label: "Yrs Cybersecurity", value: "10+" },
+            { label: "Speaking Events", value: "100+" },
+            { label: "Certifications", value: "17+" },
+            { label: "Communities", value: "50+" },
           ].map((stat) => (
             <div key={stat.label} className="text-center">
               <div className="text-2xl font-black gradient-text-blue">{stat.value}</div>
@@ -181,7 +181,7 @@ export function HeroSection() {
         transition={{ delay: 1.8, duration: 0.7 }}
         className="absolute left-6 top-1/2 -translate-y-1/2 hidden xl:flex flex-col gap-3 z-10"
       >
-        {["Go", "TypeScript", "Python", "Kubernetes", "Three.js"].map((tech, i) => (
+        {["ICS Security", "Cryptography", "Solidity", "Python", "Blockchain"].map((tech, i) => (
           <div
             key={tech}
             className="text-xs text-[#475569] hover:text-[#60a5fa] transition-colors cursor-default"
